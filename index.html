@@ -102,6 +102,23 @@
   .work .more { font-size: .875rem; margin-top: .25rem; }
   .work .more a { margin-right: 1rem; }
 
+  .posts { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.5rem 1.25rem; }
+  .posts a { display: block; color: inherit; }
+  .posts a:hover { text-decoration: none; }
+  .posts a:hover .pt { text-decoration: underline; text-underline-offset: 3px; }
+  .cover {
+    --c: var(--word);
+    display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start;
+    aspect-ratio: 16 / 9; padding: 1rem 1.1rem .8rem; border: 1px solid var(--rule); border-radius: 6px;
+    background: linear-gradient(135deg, color-mix(in srgb, var(--c) 16%, var(--paper)), var(--paper) 70%);
+    transition: border-color .15s;
+  }
+  .cover.alt { --c: var(--region); }
+  .posts a:hover .cover { border-color: var(--c); }
+  .cover .k { font-size: 1.5rem; font-weight: 600; line-height: 1.3; padding: 0 .15em; margin: .25em 0 0 .2em; outline: 1.5px solid var(--c); outline-offset: .2em; }
+  .cover .m { font-size: .75rem; color: var(--soft); font-variant-numeric: tabular-nums; }
+  .pt { display: block; margin-top: .6rem; font-size: .9375rem; font-weight: 500; line-height: 1.5; }
+
   .pubs { margin: 0; padding: 0; list-style: none; font-size: .9375rem; line-height: 1.55; }
   .pubs li { margin-bottom: 1rem; }
   .pubs .t { font-weight: 500; display: block; }
@@ -204,6 +221,71 @@
         <p data-l="en">CORD, DEER, CREPE and CREAM: datasets and models for reading receipts and documents end to end, running in CLOVA OCR.</p>
         <p data-l="ko">CORD, DEER, CREPE, CREAM. 영수증과 문서를 처음부터 끝까지 읽어내는 데이터셋과 모델로, CLOVA OCR에 적용되어 있습니다.</p>
       </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 data-l="en">From the team's tech blog</h2>
+    <h2 data-l="ko">팀 테크 블로그</h2>
+    <p class="soft" data-l="en">Write-ups from my team on how we build these models.</p>
+    <p class="soft" data-l="ko">모델을 어떻게 만들었는지 저희 팀이 직접 쓴 글입니다.</p>
+    <ul class="posts">
+      <li data-l="ko"><a href="https://clova.ai/tech-blog/%EB%AC%B4%EC%97%87%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%98%EA%B3%A0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A1%B0%ED%95%A9%ED%95%A0%EA%B9%8C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%83%9D%EC%84%B1-%EB%AA%A8%EB%8D%B8">
+        <span class="cover"><span class="k">이미지 생성</span><span class="m">NAVER CLOUD Tech Blog · 2026.09</span></span>
+        <span class="pt">무엇을 선택하고 어떻게 조합할까: 이미지 생성 모델 학습 레시피</span>
+      </a></li>
+      <li data-l="en"><a href="https://clova.ai/en/tech-blog/training-an-image-generation-model-from-scratch-what-we-chose-and-how-it-fits-together">
+        <span class="cover"><span class="k">Image Generation</span><span class="m">NAVER CLOUD Tech Blog · 2026.09</span></span>
+        <span class="pt">Training an image generation model from scratch: What we chose, and how it fits together</span>
+      </a></li>
+      <li data-l="ko"><a href="https://clova.ai/tech-blog/%EC%86%8D%EB%8F%84%EC%99%80-%EB%B9%84%EC%9A%A9%EC%9D%98-%EC%97%B4%EC%87%A0-%EB%A9%80%ED%8B%B0%EB%AA%A8%EB%8B%AC-ai-%ED%95%99%EC%8A%B5%EC%9D%84-%EA%B0%89%EC%95%84%EB%A8%B9%EB%8A%94-%EC%9D%B4">
+        <span class="cover alt"><span class="k">이미지 토큰</span><span class="m">NAVER CLOUD Tech Blog · 2026.08</span></span>
+        <span class="pt">속도와 비용의 열쇠: 멀티모달 AI 학습을 갉아먹는 ‘이미지 토큰 불균형’ 이야기</span>
+      </a></li>
+      <li data-l="en"><a href="https://clova.ai/en/tech-blog/speed-and-cost-the-image-token-imbalance-eating-into-multimodal-ai-training">
+        <span class="cover alt"><span class="k">Image Tokens</span><span class="m">NAVER CLOUD Tech Blog · 2026.08</span></span>
+        <span class="pt">Speed and cost: The “image token imbalance” eating into multimodal AI training</span>
+      </a></li>
+      <li data-l="ko"><a href="https://clova.ai/tech-blog/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%88%88%EA%B3%BC-%EA%B7%80%EB%A1%9C-%ED%98%84%EC%9E%A5%EC%9D%84-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8B%A4-%EB%8F%85%EC%9E%90-%EC%9D%B8%EC%BD%94%EB%8D%94%EC%99%80">
+        <span class="cover"><span class="k">SEED 4B</span><span class="m">NAVER CLOUD Tech Blog · 2026.06</span></span>
+        <span class="pt">우리의 눈과 귀로 현장을 이해하다: 독자 인코더와 HyperCLOVA X SEED 4B 개발기</span>
+      </a></li>
+      <li data-l="en"><a href="https://clova.ai/en/tech-blog/seeing-and-hearing-the-field-for-ourselves-building-our-own-encoders-and-hyperclova-x-seed-4b">
+        <span class="cover"><span class="k">SEED 4B</span><span class="m">NAVER CLOUD Tech Blog · 2026.06</span></span>
+        <span class="pt">Seeing and hearing the field for ourselves: Building our own encoders and HyperCLOVA X SEED 4B</span>
+      </a></li>
+      <li data-l="ko"><a href="https://clova.ai/tech-blog/hyperclova-x-omni-%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C-ai-%EC%98%B4%EB%8B%88%EB%AA%A8%EB%8D%B8%EC%9D%84-%ED%96%A5%ED%95%9C-%EC%97%AC%EC%A0%95">
+        <span class="cover alt"><span class="k">OMNI</span><span class="m">NAVER CLOUD Tech Blog · 2025.12</span></span>
+        <span class="pt">HyperCLOVA X OMNI: 국가대표 AI, 옴니모델을 향한 여정</span>
+      </a></li>
+      <li data-l="en"><a href="https://clova.ai/en/tech-blog/hyperclova-x-omni-koreas-flagship-ai-on-the-road-to-omnimodality">
+        <span class="cover alt"><span class="k">OMNI</span><span class="m">NAVER CLOUD Tech Blog · 2025.12</span></span>
+        <span class="pt">HyperCLOVA X OMNI: Korea’s flagship AI on the road to omnimodality</span>
+      </a></li>
+      <li data-l="ko"><a href="https://clova.ai/tech-blog/ai-%EC%83%9D%ED%83%9C%EA%B3%84%EC%97%90-%EC%94%A8%EC%95%97%EC%9D%84-%EB%BF%8C%EB%A6%AC%EB%8B%A4-%EC%83%81%EC%97%85%EC%9A%A9-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-ai-hyperclova-x-seed">
+        <span class="cover"><span class="k">SEED</span><span class="m">NAVER CLOUD Tech Blog · 2025.04</span></span>
+        <span class="pt">AI 생태계에 씨앗을 뿌리다: 상업용 오픈소스 AI, HyperCLOVA X SEED</span>
+      </a></li>
+      <li data-l="en"><a href="https://clova.ai/en/tech-blog/sowing-the-seeds-in-the-ai-ecosystem-introducing-hyperclova-x-seed-a-commercial-open-source-ai">
+        <span class="cover"><span class="k">SEED</span><span class="m">NAVER CLOUD Tech Blog · 2025.04</span></span>
+        <span class="pt">Planting the seeds for an AI ecosystem: Introducing HyperCLOVA X SEED, a commercial open-source AI</span>
+      </a></li>
+      <li data-l="ko"><a href="https://clova.ai/tech-blog/hyperclova-x-video-%EC%98%81%EC%83%81%EC%9D%84-%EA%BF%B0%EB%9A%AB%EC%96%B4-%EB%B3%B4%EB%8B%A4">
+        <span class="cover alt"><span class="k">Video</span><span class="m">NAVER CLOUD Tech Blog · 2025.03</span></span>
+        <span class="pt">HyperCLOVA X Video: 영상을 꿰뚫어 보다</span>
+      </a></li>
+      <li data-l="en"><a href="https://clova.ai/en/tech-blog/hyperclova-x-video-seeing-through-motion">
+        <span class="cover alt"><span class="k">Video</span><span class="m">NAVER CLOUD Tech Blog · 2025.03</span></span>
+        <span class="pt">HyperCLOVA X Video: Seeing through motion</span>
+      </a></li>
+      <li data-l="ko"><a href="https://clova.ai/tech-blog/hyperclova-x-vision-%ED%95%98%EC%9D%B4%ED%8D%BC%ED%81%B4%EB%A1%9C%EB%B0%94-%EB%88%88%EC%9D%84-%EB%9C%A8%EB%8B%A4">
+        <span class="cover"><span class="k">Vision</span><span class="m">NAVER CLOUD Tech Blog · 2024.08</span></span>
+        <span class="pt">HyperCLOVA X Vision: 눈을 뜨다</span>
+      </a></li>
+      <li data-l="en"><a href="https://clova.ai/en/tech-blog/en-introducing-hyperclova-x-vision">
+        <span class="cover"><span class="k">Vision</span><span class="m">NAVER CLOUD Tech Blog · 2024.08</span></span>
+        <span class="pt">Introducing HyperCLOVA X Vision</span>
+      </a></li>
     </ul>
   </section>
 
